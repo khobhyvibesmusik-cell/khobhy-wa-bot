@@ -1,0 +1,10 @@
+{
+  "name": "khobhy-wa-bot",
+  "version": "1.0.0",
+  "description": "KHOBHY WA BOT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
